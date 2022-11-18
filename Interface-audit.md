@@ -29,3 +29,27 @@ Hieronder ga ik iets vertellen over elk onderdeel op het Miro bord.
 ### 3e partij
 ![image](https://user-images.githubusercontent.com/101579892/202695204-89de4f56-44ee-451a-b27b-7a538dbcbd9b.png)
 
+### Buttons
+![image](https://user-images.githubusercontent.com/101579892/202725707-0689e2b6-10cd-4393-9655-6c437d933f62.png)
+
+### Headings
+![image](https://user-images.githubusercontent.com/101579892/202725803-1a6e46ad-20ae-4ed3-bdfc-99f006dce995.png)
+
+### Lijsten
+![image](https://user-images.githubusercontent.com/101579892/202725900-f7946262-0212-4b43-b49c-3fc1da0deb5b.png)
+
+### Kleuren
+![image](https://user-images.githubusercontent.com/101579892/202726004-60fb2694-a63a-4018-9494-908c3a31c1d1.png)
+
+### Navigatie
+![image](https://user-images.githubusercontent.com/101579892/202726174-bfbe51d3-702a-462b-b202-1f0dbb1cc8ba.png)
+
+### Logo
+![image](https://user-images.githubusercontent.com/101579892/202726308-f2ff8cd9-aded-4429-8d95-07ba8a3fee39.png)
+
+### Teksten
+![image](https://user-images.githubusercontent.com/101579892/202726536-34e428bc-934c-4b19-a96b-c6437854610f.png)
+
+
+
+
