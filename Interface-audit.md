@@ -14,6 +14,8 @@ Hieronder ga ik iets vertellen over elk onderdeel op het Miro bord.
 ### Formulieren/inputs
 ![image](https://user-images.githubusercontent.com/101579892/202689367-4ef153e6-e0f0-4517-b129-8f44d89fc38a.png)
 
+Hierboven ziet u de formulieren die we op de website van Vini Mini gevonden hebben. Voor het maken van de living styleguide is het belangrijk om stil te staan bij welke vorm of vormen we gebruiken op de website. Hierboven is te zien dat sommige formulieren ronde hoeken hebben, en anderen weer niet. Sommige formulieren hebben een gele knop, andere grijze of blauwe. Het is belangrijk om hierover eenheid te creëren om verwarring of chaos te voorkomen.
+
 ### Images/videos
 ![image](https://user-images.githubusercontent.com/101579892/202693889-5ee93aea-3b48-4d8e-b7ea-5954922f23a5.png)
 
