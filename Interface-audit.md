@@ -14,3 +14,18 @@ Hieronder ga ik iets vertellen over elk onderdeel op het Miro bord.
 ### Formulieren/inputs
 ![image](https://user-images.githubusercontent.com/101579892/202689367-4ef153e6-e0f0-4517-b129-8f44d89fc38a.png)
 
+### Images/videos
+![image](https://user-images.githubusercontent.com/101579892/202693889-5ee93aea-3b48-4d8e-b7ea-5954922f23a5.png)
+
+### Icons
+![image](https://user-images.githubusercontent.com/101579892/202694293-3628fea0-dd26-4d39-b1d8-ec26bfe1d852.png)
+
+### Reclames/social media
+![image](https://user-images.githubusercontent.com/101579892/202694796-2dc45b53-414a-44bb-a1c2-36c8f569cfda.png)
+
+### Interactieve componenten
+![image](https://user-images.githubusercontent.com/101579892/202695131-05e0fda3-e4d5-45bc-bbfb-47242ea7771b.png)
+
+### 3e partij
+![image](https://user-images.githubusercontent.com/101579892/202695204-89de4f56-44ee-451a-b27b-7a538dbcbd9b.png)
+
