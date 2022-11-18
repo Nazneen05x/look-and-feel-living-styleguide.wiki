@@ -10,3 +10,5 @@ Na het analyseren zijn we als groep gaan schetsen voor de styleguide website. Er
 ## Bestaande code
 
 Bij het maken van de schetsen hadden we al een idee van hoe de styleguide eruit zou zien. We hadden namelijk gebrainstormd en besloten dat we zouden werken met de code van de website van Nazneen. Haar website zag er iets anders uit, maar dit zouden we nog aanpassen.
+
+![MicrosoftTeams-image (2)](https://user-images.githubusercontent.com/112856683/202695352-6166e7ba-519a-4c05-a34b-a936f92e2d5b.png)
