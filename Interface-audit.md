@@ -24,6 +24,8 @@ Het is belangrijk om bij de afbeeldingen en videos van een website regels te heb
 ### Icons
 ![image](https://user-images.githubusercontent.com/101579892/202694293-3628fea0-dd26-4d39-b1d8-ec26bfe1d852.png)
 
+De icons van Vini Mini zijn onder andere plaatjes van verschillende allergenen. Het is bijvoorbeeld handig om al deze afbeeldingen uit het bovenstaande Miro bord in SVG formaat te hebben zodat we deze in de living styleguide kunnen toevoegen met afgesproken afmetingen erbij. Verder is het handig om in de styleguide de gebruikte kleuren van deze iconen te benoemen.
+
 ### Reclames/social media
 ![image](https://user-images.githubusercontent.com/101579892/202694796-2dc45b53-414a-44bb-a1c2-36c8f569cfda.png)
 
