@@ -19,6 +19,8 @@ Hierboven ziet u de formulieren die we op de website van Vini Mini gevonden hebb
 ### Images/videos
 ![image](https://user-images.githubusercontent.com/101579892/202693889-5ee93aea-3b48-4d8e-b7ea-5954922f23a5.png)
 
+Het is belangrijk om bij de afbeeldingen en videos van een website regels te hebben afgestemd over de grootte, bijschrift en achtergrond. Een afbeelding moet scherp zijn en bijvoorbeeld niet misvormd. Op het bovenstaande Miro bord zien we onder andere een afbeelding van een stappenplan van het geven van hun product en de verschillende soorten supplementen.
+
 ### Icons
 ![image](https://user-images.githubusercontent.com/101579892/202694293-3628fea0-dd26-4d39-b1d8-ec26bfe1d852.png)
 
