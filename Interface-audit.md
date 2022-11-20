@@ -54,18 +54,27 @@ Op de website van Vini Mini zien we headings van veel verschillende kleuren: wit
 ### Lijsten
 ![image](https://user-images.githubusercontent.com/101579892/202725900-f7946262-0212-4b43-b49c-3fc1da0deb5b.png)
 
+De lijsten op de website van Vini Mini bestaan uit puntjes of cijfers als bulletpoints.
+
 ### Kleuren
 ![image](https://user-images.githubusercontent.com/101579892/202726004-60fb2694-a63a-4018-9494-908c3a31c1d1.png)
+
+Hierboven zie je de verschillende kleuren van Vini Mini met de hex kleurcode erbij. Deze kleuren worden gebruikt in het logo, de tekst, buttons, headings en andere componenten op de website.
 
 ### Navigatie
 ![image](https://user-images.githubusercontent.com/101579892/202726174-bfbe51d3-702a-462b-b202-1f0dbb1cc8ba.png)
 
+De navigatie op de website van Vini Mini is op de desktopversie horizontaal en een uitklapmenu. Op de mobiele versie is de navigatie verticaal. Wat heel kenmerkend is voor de navigatie van Vini Mini zijn de pijltjes. Het is handig om het lettertype van de navigatie te vergroten omdat deze nu op de website heel klein is en het contrast niet goed, dus niet accessible voor iedereen. Verder kunnen we regels opstellen voor de lettertype en tussenruimtes.
+
 ### Logo
 ![image](https://user-images.githubusercontent.com/101579892/202726308-f2ff8cd9-aded-4429-8d95-07ba8a3fee39.png)
+
+Het logo van Vini Mini bestaat uit een icoon van een pinda en een ei. Er zijn 2 verschillende lettertypes gebruikt. De kleur van 'Mini' zou misschien aangepast moeten worden omdat hier het kleurcontrast niet goed genoeg is met de witte achtergrond. Ook is er een regel over de witruimte dat om het logo minimaal een logogrootte aan witruimte moet zijn.
 
 ### Teksten
 ![image](https://user-images.githubusercontent.com/101579892/202726536-34e428bc-934c-4b19-a96b-c6437854610f.png)
 
+Het is belangrijk om over de teksten regels op te stellen over bijvoorbeeld dat de tekst links wordt uitgelijnd, het lettertype 'Montserrat' wordt gebruikt, en dat belangrijke woorden worden dikgedrukt.
 
 
 
