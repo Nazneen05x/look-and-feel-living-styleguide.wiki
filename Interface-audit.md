@@ -29,6 +29,8 @@ De icons van Vini Mini zijn onder andere plaatjes van verschillende allergenen. 
 ### Reclames/social media
 ![image](https://user-images.githubusercontent.com/101579892/202694796-2dc45b53-414a-44bb-a1c2-36c8f569cfda.png)
 
+Op de beginpagina van Vini Mini staat bijna onderaan de pagina een youtube video met daarin uitgelegd wie Vini Mini is en waarom ze het hebben opgericht. Verder maakt Vini Mini ook gebruik van Facebook en Instagram. Bovenaan de website pagina van Vini Mini staat een kleine gele opvallende banner reclame met daarin dat je geen verzendkosten hoeft te betalen na de aankoop van bepaalde producten.
+
 ### Interactieve componenten
 ![image](https://user-images.githubusercontent.com/101579892/202695131-05e0fda3-e4d5-45bc-bbfb-47242ea7771b.png)
 
