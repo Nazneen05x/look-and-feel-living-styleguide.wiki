@@ -39,6 +39,8 @@ Op de website pagina van Vini Mini staan een aantal interactieve componenten. Ee
 ### 3e partij
 ![image](https://user-images.githubusercontent.com/101579892/202695204-89de4f56-44ee-451a-b27b-7a538dbcbd9b.png)
 
+Met 3e partij worden bijvoorbeeld de componenten die van een andere website komen, of teksten die niet door Vini Mini zijn geschreven bedoeld. Op de website hebben we bijvoorbeeld een formulier van Typeform kunnen vinden, een Surve van Hotjar, een Eit Food logo, en foto's van experts op het gebied van voedselallergieën. We hebben nog geen regels hierover afgesproken. Wel denk ik dat het handig is dat Vini Mini in de toekomst de derde partijen van bijvoorbeeld de invulformulieren niet meer nodig heeft omdat ze zelf invulformulieren hebben.
+
 ### Buttons
 ![image](https://user-images.githubusercontent.com/101579892/202725707-0689e2b6-10cd-4393-9655-6c437d933f62.png)
 
