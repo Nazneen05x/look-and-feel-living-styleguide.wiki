@@ -49,6 +49,8 @@ Vini Mini maakt op hun website gebruikt van buttons met verschillend uiterlijk. 
 ### Headings
 ![image](https://user-images.githubusercontent.com/101579892/202725803-1a6e46ad-20ae-4ed3-bdfc-99f006dce995.png)
 
+Op de website van Vini Mini zien we headings van veel verschillende kleuren: wit, groen/blauw, oranje en zwart. Het is belangrijk om eenheid te creëeren over de headings. Het is bijvoorbeeld handig om een juiste grootte, dikte, plaatsing en kleur af te spreken.
+
 ### Lijsten
 ![image](https://user-images.githubusercontent.com/101579892/202725900-f7946262-0212-4b43-b49c-3fc1da0deb5b.png)
 
