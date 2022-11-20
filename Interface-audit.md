@@ -44,6 +44,8 @@ Met 3e partij worden bijvoorbeeld de componenten die van een andere website kome
 ### Buttons
 ![image](https://user-images.githubusercontent.com/101579892/202725707-0689e2b6-10cd-4393-9655-6c437d933f62.png)
 
+Vini Mini maakt op hun website gebruikt van buttons met verschillend uiterlijk. We zien buttons met een geel, groene en grijze kleur. We zien buttons met alleen hoofdletter, maar ook buttons met hoofd en kleine letters. Bij alle buttons is de tekst gecentreerd, en veel buttons hebben ronde hoeken. Een button heeft ook een pijl achter de tekst staan. Sommige buttons hebben een witte achtergrond en andere een groene die veranderd wanneer je eroverheen hovert. Wij willen dat de huisregel word dat alle letters hoofdletters zijn.
+
 ### Headings
 ![image](https://user-images.githubusercontent.com/101579892/202725803-1a6e46ad-20ae-4ed3-bdfc-99f006dce995.png)
 
