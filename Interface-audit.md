@@ -34,6 +34,8 @@ Op de beginpagina van Vini Mini staat bijna onderaan de pagina een youtube video
 ### Interactieve componenten
 ![image](https://user-images.githubusercontent.com/101579892/202695131-05e0fda3-e4d5-45bc-bbfb-47242ea7771b.png)
 
+Op de website pagina van Vini Mini staan een aantal interactieve componenten. Een interactief component is bijvoorbeeld een knop waar je op kan drukken waarna iets gebeurt of een invulveld. We zien op de website van Vini Mini bijvoorbeeld een carrousel met tekst van medische experts, buttons om iets te kopen of iets toe te voegen aan de winkelwagen, invulformulier van Typeform en een progress indicator van de tekst. Bij al deze componenten is het belangrijk om goed rekening te houden met de accessibility en een juiste kleurgebruik (die ook een goed contrast heeft met de andere kleuren.).
+
 ### 3e partij
 ![image](https://user-images.githubusercontent.com/101579892/202695204-89de4f56-44ee-451a-b27b-7a538dbcbd9b.png)
 
