@@ -18,7 +18,7 @@ Lees hier uitgebreid hoe het menu is gemaakt: https://github.com/Nazneen05x/the-
 
 ### CSS:
 
-![image](https://user-images.githubusercontent.com/112861261/204032834-2fbb3bd3-10c8-47dd-a1b5-32fafac47737.png)
+![image](https://user-images.githubusercontent.com/112861261/204034814-33161d5d-2ae2-47ba-97ae-a6f8e0514ace.png)
 
 ### Achtergrond (afbeelding) 📸:
 
@@ -30,4 +30,7 @@ Lees hier uitgebreid hoe het menu is gemaakt: https://github.com/Nazneen05x/the-
 
 ![image](https://user-images.githubusercontent.com/112861261/204033891-b67c4383-8848-406d-8439-3db64846b338.png)
 ![image](https://user-images.githubusercontent.com/112861261/204033904-6b7db879-a9c3-4091-b4b5-a6091005d275.png)
+
+## Twaalf pagina's 📑:
+
 
