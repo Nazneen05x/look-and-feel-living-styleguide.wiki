@@ -33,4 +33,14 @@ Lees hier uitgebreid hoe het menu is gemaakt: https://github.com/Nazneen05x/the-
 
 ## Twaalf pagina's 📑:
 
+De twaalf pagina's heeft een simpele lay-out. Bestaat uit een h1, h2 en h3 en p's met daarin de titel (kopjes) en informatie over het onderwerp (onderdeel), en boven aan het patroon (illustratie) van Vini Mini.
+
+### HTML:
+![image](https://user-images.githubusercontent.com/112861261/204036789-da45e6a1-4776-4095-9cdc-f6527eef331a.png)
+![image](https://user-images.githubusercontent.com/112861261/204036805-ac509407-3d51-4342-85e2-33850667c1bf.png)
+
+### CSS:
+![image](https://user-images.githubusercontent.com/112861261/204036952-e47d23d2-7e58-4e8c-bf65-9a6700ac370d.png)
+![image](https://user-images.githubusercontent.com/112861261/204036970-0feaff99-eed5-4be9-a45f-b08b29e40646.png)
+![image](https://user-images.githubusercontent.com/112861261/204036977-c384bcf6-ff16-4c24-a8e4-ccb1cd6e0c79.png)
 
