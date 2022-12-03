@@ -2,7 +2,6 @@
 
 Het living style guide bestaat uit een lading page en twaalf pagina's. De lading page en een voorbeeld pagina is gemaakt door Maaike en Nazneen, de andere pagina's zijn verdeeld onder de andere Vini Mini-teamleden. 
 
-![image](https://user-images.githubusercontent.com/112861261/205461366-0363267e-2f75-47c6-bbfb-ece140f36a35.png)
 
 
 ## Lading page 📄:
