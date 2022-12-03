@@ -15,7 +15,7 @@ Lees hier uitgebreid hoe het menu is gemaakt: https://github.com/Nazneen05x/the-
 
 ### HTML:
 
-![image](https://user-images.githubusercontent.com/112861261/204032756-b9be5476-c05c-4581-82c8-78834fa134c1.png)
+![image](https://user-images.githubusercontent.com/112861261/205463201-44b52110-9352-495c-ab19-ac6f0227e171.png)
 
 ### CSS:
 
