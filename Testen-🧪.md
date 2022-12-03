@@ -6,4 +6,6 @@ Ik heb de live server gebruikt om te controleren of alles goed gaat. Is een stan
 
 ## Issues ❌✅
 
+Docenten, tweedejaars en de andere teams hebben gekeken naar ons living styleguide. Ze hebben wat issues (feedback) achtergelaten, voor ons wat we kunnen verbeteren. 
+
 ![image](https://user-images.githubusercontent.com/112861261/205462979-ca3c5671-9897-4fed-b086-b1b8730b3056.png)
