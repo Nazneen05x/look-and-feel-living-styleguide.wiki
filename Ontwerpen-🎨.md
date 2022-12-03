@@ -6,6 +6,8 @@ Na het analyseren zijn we als groep gaan schetsen voor de styleguide website. Er
 ![MicrosoftTeams-image (1)](https://user-images.githubusercontent.com/112856683/202691507-2f5cb776-a571-4c03-9613-9fd3266c93bc.png)
 ![MicrosoftTeams-image (2)](https://user-images.githubusercontent.com/112856683/202691542-d529d583-4fc9-4670-ac73-5bf348e8dad7.png)
 ![20221118_105016814_iOS](https://user-images.githubusercontent.com/112856683/202691559-7442c54d-2de3-4de5-94bc-fbed09fe65a1.jpg)
+![image](https://user-images.githubusercontent.com/112861261/205450059-a9478354-28ef-4f5b-aa94-813fd0ea2b89.png)
+
 
 ## Bestaande code
 
