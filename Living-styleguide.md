@@ -1,5 +1,17 @@
 # Living styleguide pagina's 🥜 
 
+Hieronder zie je de 12 pagina’s en de lading pagina van de living styleguide. 
+
+**Elke pagina bevat een:**
+
+- Title 
+- Informatie over het onderwerp
+- Beeld
+- Don'ts
+
+
+**Bekijk hier hoe we de pagina’s en lading pagina hebben gemaakt:** https://github.com/Nazneen05x/look-and-feel-living-styleguide/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F
+
 
 ## Lading page:
 
